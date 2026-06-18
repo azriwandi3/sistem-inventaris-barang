@@ -26,7 +26,7 @@ SET time_zone = "+00:00";
 --
 -- Table structure for table `activity_log`
 --
-
+USE db_inventaris;
 CREATE TABLE `activity_log` (
   `id` int(11) NOT NULL,
   `user_id` int(11) NOT NULL,
