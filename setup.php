@@ -1,9 +1,9 @@
 <?php
 session_start();
 
-$db_host = 'localhost';
-$db_user = 'root';
-$db_pass = '';
+$db_host = 'mariadb-azri';
+$db_user = 'azri';
+$db_pass = 'azri123';
 $db_name = 'db_inventaris';
 
 $error = '';
